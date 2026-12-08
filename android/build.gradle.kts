@@ -2,13 +2,14 @@ group = "com.cavernlabs.banana.player.banana_player"
 version = "1.0-SNAPSHOT"
 
 object Versions {
-    const val KOTLIN = "2.4.21"
-    const val AGP = "9.3.1"
-    const val COMPILE_SDK = 36
+    const val KOTLIN = "2.5.0"
+    const val AGP = "9.5.3"
+    const val COMPILE_SDK = 37
+    const val COMPILE_SDK_MINOR = 1
     const val MIN_SDK = 24
-    const val MEDIA3 = "1.5.1"
-    const val COROUTINES = "1.8.1"
-    const val MOCKITO = "5.11.0"
+    const val MEDIA3 = "1.11.1"
+    const val COROUTINES = "1.11.0"
+    const val MOCKITO = "5.25.0"
     val JAVA = JavaVersion.VERSION_17
     val JVM_TARGET = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
 }
@@ -20,8 +21,8 @@ buildscript {
     }
 
     dependencies {
-        classpath("com.android.tools.build:gradle:9.3.1")
-        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21")
+        classpath("com.android.tools.build:gradle:9.5.3")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
     }
 }
 
@@ -39,7 +40,11 @@ plugins {
 android {
     namespace = "com.cavernlabs.banana.player.banana_player"
 
-    compileSdk = Versions.COMPILE_SDK
+    compileSdk {
+        version = release(Versions.COMPILE_SDK) {
+            minorApiLevel = Versions.COMPILE_SDK_MINOR
+        }
+    }
 
     compileOptions {
         sourceCompatibility = Versions.JAVA

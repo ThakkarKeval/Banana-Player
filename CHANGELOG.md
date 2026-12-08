@@ -1,3 +1,7 @@
+## 0.0.8
+
+* Bumped package version to `0.0.8`.
+
 ## 0.0.7
 
 * **Modular Android Player Architecture**: Decomposed `BananaPlayer` into dedicated, single-responsibility collaborators:

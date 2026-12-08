@@ -6,7 +6,11 @@ plugins {
 
 android {
     namespace = "com.cavernlabs.banana.player.banana_player_example"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
     ndkVersion = flutter.ndkVersion
 
     compileOptions {

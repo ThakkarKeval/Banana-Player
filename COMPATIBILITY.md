@@ -8,11 +8,11 @@
 ## Android
 
 - Minimum Android API: 24
-- Compile SDK: 36
+- Compile SDK: 37.1
 - Java and Kotlin JVM target: 17
-- Android Gradle Plugin: 9.3.1
-- Kotlin: 2.4.21
-- Media3 / ExoPlayer: 1.5.1
+- Android Gradle Plugin: 9.5.3
+- Kotlin: 2.5.0
+- Media3 / ExoPlayer: 1.11.1
 
 The Android backend includes Media3's progressive, HLS, and DASH modules. Available codecs and formats still depend on the Android device.
 
