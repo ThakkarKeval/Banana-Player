@@ -5,7 +5,7 @@ This folder stores durable project memory for **Banana Player** (`banana_player`
 ## Quick Facts
 
 - **Package Name**: `banana_player`
-- **Current Package Version**: `0.0.8` (declared in `pubspec.yaml` and `ios/banana_player.podspec`)
+- **Current Package Version**: `0.0.9` (declared in `pubspec.yaml` and `ios/banana_player.podspec`)
 - **Android Namespace / Group**: `com.cavernlabs.banana.player.banana_player`
 - **Example App ID**: `com.cavernlabs.banana.player.banana_player_example`
 - **Registered Plugin Platforms** (`pubspec.yaml`): `android`, `ios` (stub `linux/`, `macos/`, `windows/` directories exist in repo from template, excluded in `.pubignore`)

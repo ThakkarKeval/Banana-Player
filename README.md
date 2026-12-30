@@ -46,7 +46,7 @@ Add `banana_player` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  banana_player: ^0.0.8
+  banana_player: ^0.0.9
 ```
 
 Or run:

@@ -1,3 +1,9 @@
+## 0.0.9
+
+* Upgraded Pigeon code generator to `^32.0.0` and regenerated Dart, Kotlin, and Swift IPC bindings.
+* Updated AndroidX Media3 to `1.11.2`, Gradle wrapper to `9.9.4`, and CI `actions/checkout` to `v7`.
+* Added project `memory/` documentation (excluded from pub.dev package).
+
 ## 0.0.8
 
 * Bumped package version to `0.0.8`.
