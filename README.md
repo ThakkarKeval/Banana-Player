@@ -29,7 +29,7 @@ A high-performance, cross-platform video player plugin for Flutter. Powered nati
 
 | Platform | Minimum Version | Native Backend |
 | :--- | :--- | :--- |
-| **Android** | API 24 (Android 7.0+) | AndroidX Media3 / ExoPlayer 1.11.1 |
+| **Android** | API 24 (Android 7.0+) | AndroidX Media3 / ExoPlayer 1.11.2 |
 | **iOS** | iOS 15.0+ | AVPlayer / AVFoundation |
 
 > For comprehensive details on build targets, JVM targets, Gradle Version Catalogs, and Media3 capabilities, consult the [Compatibility Matrix](COMPATIBILITY.md).

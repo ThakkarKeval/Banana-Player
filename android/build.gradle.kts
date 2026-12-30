@@ -7,7 +7,7 @@ object Versions {
     const val COMPILE_SDK = 37
     const val COMPILE_SDK_MINOR = 1
     const val MIN_SDK = 24
-    const val MEDIA3 = "1.11.1"
+    const val MEDIA3 = "1.11.2"
     const val COROUTINES = "1.11.0"
     const val MOCKITO = "5.25.0"
     val JAVA = JavaVersion.VERSION_17

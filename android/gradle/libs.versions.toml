@@ -7,7 +7,7 @@ compileSdkMinor = "1"
 minSdk = "24"
 
 # Media3 & ExoPlayer
-media3 = "1.11.1"
+media3 = "1.11.2"
 
 # Coroutines
 coroutines = "1.11.0"

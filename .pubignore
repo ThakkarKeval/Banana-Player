@@ -22,6 +22,7 @@ example/ios/.symlinks/
 /coverage/
 /doc/
 
-# Internal documentation and issue reports
+# Internal documentation, project memory, and issue reports
+/memory/
 FIXED_ISSUES.md
 
